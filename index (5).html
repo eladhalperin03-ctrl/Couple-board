@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>לוח היעדים של אלעד וענב</title>
+<meta name="claude:search" content="לוח יעדים שבועי בעברית עם לשוניות לפי תאריך, טבלת סימוני וי ואיקס, יעדים, פרסים, עונשים, הערות וחתימות בציור חופשי. עיצוב פשוט ומודרני למובייל. דומה ללוח מטלות או טבלת תגמולים משפחתית.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1d2433;--mu:#6b7487;--ac:#4f46e5;--ac2:#eef0ff;--bd:#dde1ec;--ok:#16a34a;--no:#dc2626;--okbg:#dcfce7;--nobg:#fee2e2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12141c;--card:#1b1e29;--tx:#eceef5;--mu:#9aa3b8;--ac:#8b85ff;--ac2:#262a45;--bd:#2d3244;--ok:#4ade80;--no:#f87171;--okbg:#12361f;--nobg:#3d1a1a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12141c;--card:#1b1e29;--tx:#eceef5;--mu:#9aa3b8;--ac:#8b85ff;--ac2:#262a45;--bd:#2d3244;--ok:#4ade80;--no:#f87171;--okbg:#12361f;--nobg:#3d1a1a;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Rubik",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:16px}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 14px 6px;max-width:760px;margin:auto}
+h1{font-size:1.25rem;margin:0;font-weight:700}
+.lock{border:0;background:var(--ac);color:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:.85rem;white-space:nowrap}
+.lock.on{background:var(--ok);color:#06210f}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:8px 14px;max-width:760px;margin:auto;-webkit-overflow-scrolling:touch}
+.tab{flex:none;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:999px;padding:7px 14px;font:inherit;font-size:.9rem}
+.tab.act{background:var(--ac);color:#fff;border-color:var(--ac)}
+.tab.add{color:var(--ac);font-weight:700}
+main{max-width:760px;margin:auto;padding:4px 14px 40px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:14px;margin-top:12px}
+h2{font-size:1rem;margin:0 0 10px}
+input,textarea{font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:8px;width:100%}
+input:focus,textarea:focus{outline:2px solid var(--ac);outline-offset:0}
+textarea{resize:vertical;min-height:60px}
+.scroll{overflow-x:auto}
+table{border-collapse:separate;border-spacing:5px;width:100%;min-width:520px}
+th{vertical-align:top;font-weight:500}
+th input{font-weight:600;text-align:center}
+.tg{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:.78rem;color:var(--mu)}
+.tg input{width:54px;padding:5px;text-align:center}
+td{vertical-align:top;background:var(--bg);border-radius:12px;padding:6px}
+.mark{width:100%;height:42px;border:1px dashed var(--bd);background:var(--card);border-radius:10px;font-size:1.4rem;font-weight:700;color:var(--tx);line-height:1}
+.mark.m1{color:var(--ok);background:var(--okbg);border-style:solid;border-color:var(--ok)}
+.mark.m2{color:var(--no);background:var(--nobg);border-style:solid;border-color:var(--no)}
+.mark.m3{background:linear-gradient(90deg,var(--okbg),var(--nobg));border-style:solid;border-color:var(--bd)}
+.mark.m3 b{color:var(--ok)}.mark.m3 i{color:var(--no);font-style:normal}
+td textarea{min-height:44px;margin-top:5px;padding:5px;font-size:.8rem}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.chip{border-radius:12px;padding:10px;text-align:center;background:var(--bg);border:1px solid var(--bd);font-size:.9rem}
+.chip .big{font-size:1.6rem;font-weight:700;display:block}
+.chip.y{background:var(--okbg);border-color:var(--ok)}.chip.y .big{color:var(--ok)}
+.chip.n{background:var(--nobg);border-color:var(--no)}.chip.n .big{color:var(--no)}
+.chip.all{grid-column:1/-1}
+.lr{display:grid;grid-template-columns:110px 1fr;gap:8px;align-items:center;margin-bottom:8px}
+.lr span{font-size:.85rem;color:var(--mu);overflow:hidden;text-overflow:ellipsis}
+.sigs{display:grid;gap:12px}
+.half{margin-top:22px;border-top:3px solid var(--ac);padding-top:10px}.half>h3{margin:0;color:var(--ac);font-size:1.15rem}
+.sig canvas{width:100%;height:120px;background:#fff;border:1px solid var(--bd);border-radius:12px;touch-action:none;display:block}
+.sig .nm{display:flex;justify-content:space-between;align-items:center;margin-top:4px;font-weight:600}
+.sig button{border:0;background:none;color:var(--mu);font:inherit;font-size:.8rem}
+.dt{display:flex;align-items:center;gap:8px}.dt input{max-width:200px}
+.locked .f,.locked .mark,.locked canvas,.locked .sig button,.locked .tab.add{pointer-events:none}
+.banner{background:var(--ac2);color:var(--ac);border-radius:12px;padding:8px 12px;font-size:.85rem;margin-top:8px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;padding:20px;z-index:50}
+.modal.show{display:flex}
+.box{background:var(--card);border-radius:16px;padding:18px;width:100%;max-width:340px}
+.box h3{margin:0 0 10px}.box .row{display:flex;gap:8px;margin-top:10px}
+.box button{flex:1;border:0;border-radius:10px;padding:10px;font:inherit}
+.b1{background:var(--ac);color:#fff}.b2{background:var(--bg);color:var(--tx)}
+.err{color:var(--no);font-size:.85rem;margin-top:6px;min-height:1.1em}
+</style>
+</head>
+<body>
+<header><h1>לוח היעדים של אלעד וענב</h1><button class="lock" id="lockBtn">🔒 עריכה</button></header>
+<div class="tabs" id="tabs"></div>
+<main id="app" class="locked"><div id="banner"></div><div id="panel"></div></main>
+<div class="modal" id="modal"><div class="box"><h3>הזנת סיסמה לעריכה</h3>
+<input type="password" id="pw" placeholder="סיסמה" autocomplete="off">
+<div class="err" id="err"></div>
+<div class="row"><button class="b2" id="cancel">ביטול</button><button class="b1" id="ok">אישור</button></div></div></div>
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getFirestore,collection,doc,setDoc,onSnapshot} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+var FBCFG={apiKey:"AIzaSyApUEGLUlrQvKePoh8VgBCerBk6PMW_ktg",authDomain:"shaked-s-board.firebaseapp.com",projectId:"shaked-s-board",storageBucket:"shaked-s-board.firebasestorage.app",messagingSenderId:"669928199493",appId:"1:669928199493:web:0908bea5eaf6ddd0489a2c"};
+var KEY='couple-board-v1',AKEY='couple-auth-v1',PASS='weloveshaked',HOUR=3600000;
+var state=null,cur=0,until=0;
+var DAYS=['יום א','יום ב','יום ג','יום ד','יום ה','יום ו'];
+function mem(n){n=n||4;var cells=[];for(var i=0;i<n;i++)cells.push({m:0,t:''});return{label:'',target:'',cells:cells,prize:'',punish:''}}
+var NAMES=['אלעד','ענב'],picked=false;
+function newHalf(){return{h:DAYS.slice(),rows:[mem(6),mem(6),mem(6)],prize1:'',prize2:'',allPrize:'',allPunish:'',notes:''}}
+function newTab(n){return{date:'',p:[newHalf(),newHalf()],sigs:['',''],n:n}}
+function closest(){var now=new Date(),today=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()),best=0,bd=Infinity,bv=0;
+state.tabs.forEach(function(t,i){if(!t.date)return;var v=Date.parse(t.date),d=Math.abs(v-today);if(d<bd||(d===bd&&v<bv)){best=i;bd=d;bv=v}});return best}
+function load(){try{var s=localStorage.getItem(KEY);if(s)state=JSON.parse(s)}catch(e){}
+if(!state||!state.tabs||!state.tabs.length){state={tabs:[]};for(var i=1;i<=10;i++)state.tabs.push(newTab(i))}
+cur=closest();
+try{until=+localStorage.getItem(AKEY)||0}catch(e){}}
+var fdb=null,canW=true,pending={},timers={},drawing=false;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}
+if(!fdb)return;var t=state.tabs[cur],id='couple'+t.n;pending[id]=1;clearTimeout(timers[id]);
+timers[id]=setTimeout(function(){setDoc(doc(fdb,'tabs',id),JSON.parse(JSON.stringify(t))).then(function(){delete pending[id]}).catch(function(){delete pending[id];document.getElementById('banner').innerHTML='<div class="banner">השמירה נכשלה. ייתכן שאין לך הרשאת כתיבה בלוח.</div>'})},600)}
+function norm(o){return JSON.stringify(o,function(k,v){if(v&&typeof v==='object'&&!Array.isArray(v)){var s={};Object.keys(v).sort().forEach(function(q){s[q]=v[q]});return s}return v})}
+function onSnap(qs){
+var map={},curN=state.tabs[cur].n,before=norm(state.tabs[cur]);
+state.tabs.forEach(function(t){map[t.n]=t});
+qs.docs.forEach(function(d){var x=d.data();if(x&&x.n&&x.p&&x.sigs&&!pending['couple'+x.n])map[x.n]=JSON.parse(JSON.stringify(x))});
+state.tabs=Object.keys(map).map(function(k){return map[k]}).sort(function(a,b){return a.n-b.n});
+for(var i=0;i<state.tabs.length;i++)if(state.tabs[i].n===curN)cur=i;
+if(!picked&&!qs.metadata.fromCache){picked=true;cur=closest()}
+try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}
+var a=document.activeElement,typing=a&&a.closest&&a.closest('#panel')&&(a.tagName==='INPUT'||a.tagName==='TEXTAREA');
+if((state.tabs[cur].n!==curN||norm(state.tabs[cur])!==before)&&!typing&&!drawing)render();else renderTabs()}
+function initDb(){
+try{var app=initializeApp(FBCFG);fdb=getFirestore(app);
+onSnapshot(collection(fdb,'tabs'),onSnap,function(){document.getElementById('banner').innerHTML='<div class="banner">לא ניתן להתחבר לנתונים המשותפים כרגע.</div>'})}catch(e){fdb=null}}
+function editable(){return canW&&Date.now()<until}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fmt(t){if(!t.date)return 'לשונית '+t.n;var p=t.date.split('-');return p[2]+'/'+p[1]+'/'+p[0].slice(2)}
+function setPath(o,p,v){var a=p.split('.');for(var i=0;i<a.length-1;i++)o=o[a[i]];o[a[a.length-1]]=v}
+var SYM=['','✓','✗','<b>✓</b><i>✗</i>'];
+function renderTabs(){var h='';state.tabs.forEach(function(t,i){h+='<button class="tab'+(i===cur?' act':'')+'" data-i="'+i+'">'+esc(fmt(t))+'</button>'});
+h+='<button class="tab add" id="addTab">+ לשונית</button>';document.getElementById('tabs').innerHTML=h}
+function render(){
+var t=state.tabs[cur],h='';
+h+='<div class="card dt"><label for="dt">תאריך:</label><input class="f" type="date" id="dt" data-p="date" value="'+esc(t.date)+'"></div>';
+t.p.forEach(function(hf,k){
+h+='<section class="half"><h3>'+NAMES[k]+'</h3>';
+var nc=hf.h.length;h+='<div class="card scroll"><table style="min-width:'+(110*(nc+1))+'px"><thead><tr><th></th>';
+for(var c=0;c<nc;c++)h+='<th><input class="f" data-p="p.'+k+'.h.'+c+'" value="'+esc(hf.h[c])+'" placeholder="כותרת"></th>';
+h+='</tr></thead><tbody>';
+hf.rows.forEach(function(r,i){
+h+='<tr><th><input class="f" data-p="p.'+k+'.rows.'+i+'.label" value="'+esc(r.label)+'" placeholder="נושא"><div class="tg">יעד וי:<input class="f" type="number" min="0" max="'+nc+'" inputmode="numeric" data-p="p.'+k+'.rows.'+i+'.target" value="'+esc(r.target)+'"></div></th>';
+r.cells.forEach(function(ce,c){h+='<td><button class="mark m'+ce.m+'" data-h="'+k+'" data-r="'+i+'" data-c="'+c+'" aria-label="סימון">'+SYM[ce.m]+'</button><textarea class="f" data-p="p.'+k+'.rows.'+i+'.cells.'+c+'.t" placeholder="הערה">'+esc(ce.t)+'</textarea></td>'});
+h+='</tr>'});
+h+='</tbody></table><button class="tab add" data-add="'+k+'" style="margin-top:8px">+ שורה</button></div>';
+h+='<div class="card"><h2>עמידה ביעד</h2><div class="sum" id="sum'+k+'"></div></div>';
+h+='<div class="card"><h2>🎁 גזרים</h2>';
+[['prize1','עמידה ביעד אחד','גזר על עמידה ביעד אחד'],['prize2','עמידה בשני יעדים','גזר על עמידה בשני יעדים'],['allPrize','עמידה בכל היעדים','גזר על עמידה בכל היעדים']].forEach(function(q){h+='<div class="lr"><span>'+q[1]+'</span><input class="f" data-p="p.'+k+'.'+q[0]+'" value="'+esc(hf[q[0]])+'" placeholder="'+q[2]+'"></div>'});
+h+='</div>';
+h+='<div class="card"><h2>⚠️ מקלות</h2>';
+hf.rows.forEach(function(r,i){h+='<div class="lr"><span class="lbl" data-h="'+k+'" data-i="'+i+'"></span><input class="f" data-p="p.'+k+'.rows.'+i+'.punish" value="'+esc(r.punish)+'" placeholder="מקל על אי-עמידה ביעד"></div>'});
+h+='<div class="lr"><span>כל היעדים</span><input class="f" data-p="p.'+k+'.allPunish" value="'+esc(hf.allPunish)+'" placeholder="מקל על אי-עמידה בכל היעדים"></div></div>';
+h+='<div class="card"><h2>📝 הערות</h2><textarea class="f" data-p="p.'+k+'.notes" placeholder="הערות">'+esc(hf.notes)+'</textarea></div>';
+h+='</section>'});
+h+='<div class="card"><h2>✍️ חתימות</h2><div class="sigs">';
+NAMES.forEach(function(n,i){h+='<div class="sig"><canvas data-s="'+i+'"></canvas><div class="nm"><span>'+n+'</span><button data-clr="'+i+'">נקה</button></div></div>'});
+h+='</div></div>';
+document.getElementById('panel').innerHTML=h;
+updateSummary();setupSigs();applyLock();renderTabs()}
+function counts(t){return t.rows.map(function(r){var n=0;r.cells.forEach(function(c){if(c.m===1||c.m===3)n++});return n})}
+function updateSummary(){
+state.tabs[cur].p.forEach(function(t,k){
+var cn=counts(t),h='',allSet=0,allOk=true;
+t.rows.forEach(function(r,i){
+var tg=r.target===''?null:+r.target,ok=tg!==null&&cn[i]>=tg;
+if(tg!==null){allSet++;if(!ok)allOk=false}
+h+='<div class="chip '+(tg===null?'':ok?'y':'n')+'"><span class="big">'+(tg===null?'—':ok?'✓':'✗')+'</span>'+esc(r.label||'שורה '+(i+1))+'<br><small>'+cn[i]+(tg===null?'':' / '+tg)+'</small></div>'});
+var ao=allSet>0&&allOk;
+h+='<div class="chip all '+(allSet===0?'':ao?'y':'n')+'"><span class="big">'+(allSet===0?'—':ao?'✓':'✗')+'</span>עמידה בכל היעדים</div>';
+document.getElementById('sum'+k).innerHTML=h});
+document.querySelectorAll('.lbl').forEach(function(e){var i=+e.dataset.i;e.textContent=state.tabs[cur].p[e.dataset.h].rows[i].label||'שורה '+(i+1)})}
+function applyLock(){var ed=editable();
+document.getElementById('app').classList.toggle('locked',!ed);
+document.querySelectorAll('#panel input,#panel textarea').forEach(function(e){e.readOnly=!ed});
+var b=document.getElementById('lockBtn');
+if(ed){var d=new Date(until);b.className='lock on';b.textContent='🔓 עריכה עד '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);document.getElementById('banner').innerHTML=''}
+else{b.className='lock';b.textContent='🔒 עריכה';document.getElementById('banner').innerHTML='<div class="banner">'+(canW?'מצב צפייה בלבד. לחצו על ״עריכה״ והזינו סיסמה כדי לערוך.':'מצב צפייה בלבד. כדי לערוך צריך הרשאת משתתף מבעל הלוח.')+'</div>'}}
+function setupSigs(){var t=state.tabs[cur],dpr=Math.min(window.devicePixelRatio||1,2);
+document.querySelectorAll('canvas[data-s]').forEach(function(cv){
+var i=+cv.dataset.s,w=cv.clientWidth||300,hh=120;cv.width=w*dpr;cv.height=hh*dpr;
+var x=cv.getContext('2d');x.scale(dpr,dpr);x.lineWidth=2.5;x.lineCap='round';x.lineJoin='round';
+function ink(){x.strokeStyle='#111'}
+if(t.sigs[i]){var im=new Image();im.onload=function(){x.drawImage(im,0,0,w,hh)};im.src=t.sigs[i]}
+var dr=false;
+function pt(e){var r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
+cv.onpointerdown=function(e){if(!editable())return;dr=true;drawing=true;ink();cv.setPointerCapture(e.pointerId);var p=pt(e);x.beginPath();x.moveTo(p[0],p[1]);x.lineTo(p[0]+.1,p[1]+.1);x.stroke()};
+cv.onpointermove=function(e){if(!dr)return;var p=pt(e);x.lineTo(p[0],p[1]);x.stroke()};
+function end(){if(!dr)return;dr=false;drawing=false;state.tabs[cur].sigs[i]=cv.toDataURL('image/png');save()}
+cv.onpointerup=end;cv.onpointercancel=end})}
+document.getElementById('panel').addEventListener('input',function(e){
+var el=e.target;if(!editable()||!el.dataset.p)return;
+picked=true;setPath(state.tabs[cur],el.dataset.p,el.value);save();
+if(el.dataset.p==='date')renderTabs();
+if(/target|label/.test(el.dataset.p))updateSummary()});
+document.getElementById('panel').addEventListener('click',function(e){
+if(e.target.dataset.add){if(editable()){var tt=state.tabs[cur].p[e.target.dataset.add];tt.rows.push(mem(tt.h.length));save();render()}return}
+var b=e.target.closest('.mark');
+if(b&&editable()){var c=state.tabs[cur].p[b.dataset.h].rows[b.dataset.r].cells[b.dataset.c];c.m=(c.m+1)%4;b.className='mark m'+c.m;b.innerHTML=SYM[c.m];save();updateSummary();return}
+var cl=e.target.closest('[data-clr]');
+if(cl&&editable()){state.tabs[cur].sigs[+cl.dataset.clr]='';save();setupSigs()}});
+document.getElementById('tabs').addEventListener('click',function(e){
+var b=e.target.closest('.tab');if(!b)return;
+picked=true;
+if(b.id==='addTab'){if(!editable()){openModal();return}
+state.tabs.push(newTab(state.tabs.length+1));cur=state.tabs.length-1;save();render();return}
+cur=+b.dataset.i;render()});
+function openModal(){document.getElementById('modal').classList.add('show');document.getElementById('err').textContent='';var p=document.getElementById('pw');p.value='';setTimeout(function(){p.focus()},50)}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function tryPw(){if(!canW){document.getElementById('err').textContent='אין לך הרשאת עריכה בלוח';return}if(document.getElementById('pw').value===PASS){until=Date.now()+HOUR;try{localStorage.setItem(AKEY,String(until))}catch(e){}closeModal();applyLock()}else document.getElementById('err').textContent='סיסמה שגויה'}
+document.getElementById('ok').onclick=tryPw;
+document.getElementById('cancel').onclick=closeModal;
+document.getElementById('pw').onkeydown=function(e){if(e.key==='Enter')tryPw()};
+document.getElementById('lockBtn').onclick=function(){if(editable()){until=0;try{localStorage.removeItem(AKEY)}catch(e){}applyLock()}else openModal()};
+setInterval(function(){var l=document.getElementById('app').classList.contains('locked');if(editable()===l)applyLock()},10000);
+load();render();initDb();
+</script>
+</body>
+</html>
